@@ -14,8 +14,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Lyra App',
-  description: 'Built with Next.js, TypeScript, Tailwind CSS, and shadcn/ui',
+  title: 'Lyzr Credit Calculator',
+  description: 'Estimate your AI architecture costs with the Lyzr Credit Calculator - accurately predict monthly expenses for your AI agents and tools',
 }
 
 export const viewport: Viewport = {

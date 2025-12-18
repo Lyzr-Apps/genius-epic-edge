@@ -1,0 +1,120 @@
+{
+  "agent_name": "Architecture Designer Agent",
+  "agent_id": "6943fbc1163fff958df82e86",
+  "agent_purpose": "Analyze problem statements and design optimal agent architectures with component counts and token estimates",
+  "description": "Sub-agent that returns architecture specifications with detailed agent designs, KB requirements, tool lists, and token usage projections",
+  "response_schema": {
+    "problem_analysis": "string",
+    "architecture_type": "string",
+    "agents": [
+      {
+        "name": "string",
+        "type": "string",
+        "purpose": "string",
+        "tools_required": [
+          "string"
+        ],
+        "kb_required": "boolean",
+        "estimated_complexity": "string"
+      }
+    ],
+    "knowledge_bases": {
+      "count": "number",
+      "descriptions": [
+        "string"
+      ]
+    },
+    "tools": {
+      "count": "number",
+      "list": [
+        "string"
+      ]
+    },
+    "sessions": {
+      "monthly": "number",
+      "justification": "string"
+    },
+    "token_estimates": {
+      "input_tokens_per_session": "number",
+      "output_tokens_per_session": "number",
+      "complexity_justification": "string"
+    }
+  },
+  "example_response": {
+    "problem_analysis": "The system needs to help new employees with HR onboarding by answering questions about the employee handbook and scheduling relevant onboarding meetings on the calendar. This includes natural language Q&A over provided documentation and integration with a calendar tool.",
+    "architecture_type": "Single Agent",
+    "agents": [
+      {
+        "name": "HR Onboarding Assistant",
+        "type": "Single",
+        "purpose": "Handles employee onboarding queries, answers questions related to the employee handbook, and schedules onboarding meetings via the calendar.",
+        "tools_required": [
+          "calendar"
+        ],
+        "kb_required": true,
+        "estimated_complexity": "Low"
+      }
+    ],
+    "knowledge_bases": {
+      "count": 1,
+      "descriptions": [
+        "Employee Handbook: Covers all policies, procedures, and FAQs needed for onboarding Q&A."
+      ]
+    },
+    "tools": {
+      "count": 1,
+      "list": [
+        "calendar"
+      ]
+    },
+    "sessions": {
+      "monthly": 100,
+      "justification": "Usage tier is 'Light', appropriate for small teams or pilot deployments."
+    },
+    "token_estimates": {
+      "input_tokens_per_session": 700,
+      "output_tokens_per_session": 300,
+      "complexity_justification": "Majority of use involves straightforward Q&A based on a single document and simple scheduling tasks, which fits within the 'light' use case category."
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "problem_analysis": "The system needs to help new employees with HR onboarding by answering questions about the employee handbook and scheduling relevant onboarding meetings on the calendar. This includes natural language Q&A over provided documentation and integration with a calendar tool.",
+    "architecture_type": "Single Agent",
+    "agents": [
+      {
+        "name": "HR Onboarding Assistant",
+        "type": "Single",
+        "purpose": "Handles employee onboarding queries, answers questions related to the employee handbook, and schedules onboarding meetings via the calendar.",
+        "tools_required": [
+          "calendar"
+        ],
+        "kb_required": true,
+        "estimated_complexity": "Low"
+      }
+    ],
+    "knowledge_bases": {
+      "count": 1,
+      "descriptions": [
+        "Employee Handbook: Covers all policies, procedures, and FAQs needed for onboarding Q&A."
+      ]
+    },
+    "tools": {
+      "count": 1,
+      "list": [
+        "calendar"
+      ]
+    },
+    "sessions": {
+      "monthly": 100,
+      "justification": "Usage tier is 'Light', appropriate for small teams or pilot deployments."
+    },
+    "token_estimates": {
+      "input_tokens_per_session": 700,
+      "output_tokens_per_session": 300,
+      "complexity_justification": "Majority of use involves straightforward Q&A based on a single document and simple scheduling tasks, which fits within the 'light' use case category."
+    }
+  },
+  "test_timestamp": "2025-12-18T13:04:28.540998",
+  "test_passed": false
+}

@@ -1,0 +1,42 @@
+{
+  "agent_name": "Credit Estimation Coordinator",
+  "agent_id": "6943fbc0fb9128aba0f996af",
+  "test_message": "I need a customer support chatbot that answers from our company documentation and creates support tickets in Jira. Expected usage: Medium tier with GPT 5 Mini.",
+  "expected_purpose": "Orchestrate credit estimation workflow and return complete cost analysis",
+  "timestamp": "2025-12-18T13:04:21.425310",
+  "is_valid_json": true,
+  "validation_errors": [
+    "Missing 'status' field",
+    "Missing 'result' field",
+    "Missing 'metadata' field (optional but recommended)"
+  ],
+  "actual_response": {
+    "problem_statement": "I need a customer support chatbot that answers from our company documentation and creates support tickets in Jira.",
+    "usage_tier": "Medium",
+    "sessions_per_month": 1000,
+    "model_tier": "GPT 5 Mini",
+    "architecture": {
+      "agents": [
+        {
+          "name": "Customer Support Chatbot Agent",
+          "function": "Handles user queries, retrieves answers from company documentation, and initiates support ticket creation in Jira."
+        }
+      ],
+      "knowledge_bases": 1,
+      "tools": 1,
+      "estimated_monthly_sessions": 1000,
+      "estimated_input_tokens_per_session": 1500,
+      "estimated_output_tokens_per_session": 800
+    },
+    "cost_breakdown": {
+      "agent_creation_cost": 10,
+      "kb_creation_cost": 20,
+      "tool_creation_cost": 15,
+      "session_costs": 100,
+      "retrieval_costs": 40,
+      "token_costs": 110,
+      "total_monthly_cost": 295
+    }
+  },
+  "raw_response": "{\n  \"problem_statement\": \"I need a customer support chatbot that answers from our company documentation and creates support tickets in Jira.\",\n  \"usage_tier\": \"Medium\",\n  \"sessions_per_month\": 1000,\n  \"model_tier\": \"GPT 5 Mini\",\n  \"architecture\": {\n    \"agents\": [\n      {\n        \"name\": \"Customer Support Chatbot Agent\",\n        \"function\": \"Handles user queries, retrieves answers from company documentation, and initiates support ticket creation in Jira.\"\n      }\n    ],\n    \"knowledge_bases\": 1,\n    \"tools\": 1,\n    \"estimated_monthly_sessions\": 1000,\n    \"estimated_input_tokens_per_session\": 1500,\n    \"estimated_output_tokens_per_session\": 800\n  },\n  \"cost_breakdown\": {\n    \"agent_creation_cost\": 10,\n    \"kb_creation_cost\": 20,\n    \"tool_creation_cost\": 15,\n    \"session_costs\": 100,\n    \"retrieval_costs\": 40,\n    \"token_costs\": 110,\n    \"total_monthly_cost\": 295\n  }\n}"
+}

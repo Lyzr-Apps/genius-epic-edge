@@ -1,0 +1,101 @@
+{
+  "agent_name": "Cost Calculator Agent",
+  "agent_id": "6943fbc14fdf6ed46926f11c",
+  "test_message": "Calculate costs for: 3 agents, 1 knowledge base, 2 tools, 1000 sessions/month with GPT 5 Mini model. Input tokens per session: 1200, Output tokens per session: 600.",
+  "expected_purpose": "Calculate itemized costs using Lyzr pricing model",
+  "timestamp": "2025-12-18T13:04:38.111761",
+  "is_valid_json": true,
+  "validation_errors": [
+    "Missing 'status' field",
+    "Missing 'result' field",
+    "Missing 'metadata' field (optional but recommended)"
+  ],
+  "actual_response": {
+    "component_costs": {
+      "agents": {
+        "count": 3,
+        "unit_cost": "$0.05 per agent",
+        "monthly_cost": 0.0125
+      },
+      "knowledge_bases": {
+        "count": 1,
+        "unit_cost": "$1.00 per KB",
+        "monthly_cost": 0.083
+      },
+      "tools": {
+        "count": 2,
+        "unit_cost": "$0.10 per tool",
+        "monthly_cost": 0.0167
+      },
+      "sessions": {
+        "count": 1000,
+        "unit_cost": "$0.05 per session",
+        "monthly_cost": 50
+      },
+      "retrievals": {
+        "count": 5000,
+        "unit_cost": "$1.00 per 1000 retrievals",
+        "monthly_cost": 5
+      },
+      "tokens": {
+        "input_tokens": {
+          "monthly_total": 1200000,
+          "rate": "$0.01 per 1M (GPT 5 Mini)",
+          "cost": 0.012
+        },
+        "output_tokens": {
+          "monthly_total": 600000,
+          "rate": "$0.05 per 1M (GPT 5 Mini)",
+          "cost": 0.03
+        }
+      }
+    },
+    "total_monthly_cost": 55.1542,
+    "currency": "USD",
+    "cost_breakdown_table": [
+      {
+        "component": "Agent Creation",
+        "quantity": 3,
+        "unit_price": "$0.05",
+        "subtotal": "$0.0125"
+      },
+      {
+        "component": "Knowledge Base Creation",
+        "quantity": 1,
+        "unit_price": "$1.00",
+        "subtotal": "$0.0830"
+      },
+      {
+        "component": "Tool Creation",
+        "quantity": 2,
+        "unit_price": "$0.10",
+        "subtotal": "$0.0167"
+      },
+      {
+        "component": "Sessions",
+        "quantity": 1000,
+        "unit_price": "$0.05",
+        "subtotal": "$50.00"
+      },
+      {
+        "component": "Retrievals",
+        "quantity": 5000,
+        "unit_price": "$1.00 per 1000",
+        "subtotal": "$5.00"
+      },
+      {
+        "component": "Input Token Usage",
+        "quantity": 1200000,
+        "unit_price": "$0.01 per 1M",
+        "subtotal": "$0.012"
+      },
+      {
+        "component": "Output Token Usage",
+        "quantity": 600000,
+        "unit_price": "$0.05 per 1M",
+        "subtotal": "$0.03"
+      }
+    ]
+  },
+  "raw_response": "{\n  \"component_costs\": {\n    \"agents\": {\n      \"count\": 3,\n      \"unit_cost\": \"$0.05 per agent\",\n      \"monthly_cost\": 0.0125\n    },\n    \"knowledge_bases\": {\n      \"count\": 1,\n      \"unit_cost\": \"$1.00 per KB\",\n      \"monthly_cost\": 0.083\n    },\n    \"tools\": {\n      \"count\": 2,\n      \"unit_cost\": \"$0.10 per tool\",\n      \"monthly_cost\": 0.0167\n    },\n    \"sessions\": {\n      \"count\": 1000,\n      \"unit_cost\": \"$0.05 per session\",\n      \"monthly_cost\": 50\n    },\n    \"retrievals\": {\n      \"count\": 5000,\n      \"unit_cost\": \"$1.00 per 1000 retrievals\",\n      \"monthly_cost\": 5\n    },\n    \"tokens\": {\n      \"input_tokens\": {\n        \"monthly_total\": 1200000,\n        \"rate\": \"$0.01 per 1M (GPT 5 Mini)\",\n        \"cost\": 0.012\n      },\n      \"output_tokens\": {\n        \"monthly_total\": 600000,\n        \"rate\": \"$0.05 per 1M (GPT 5 Mini)\",\n        \"cost\": 0.03\n      }\n    }\n  },\n  \"total_monthly_cost\": 55.1542,\n  \"currency\": \"USD\",\n  \"cost_breakdown_table\": [\n    {\"component\": \"Agent Creation\", \"quantity\": 3, \"unit_price\": \"$0.05\", \"subtotal\": \"$0.0125\"},\n    {\"component\": \"Knowledge Base Creation\", \"quantity\": 1, \"unit_price\": \"$1.00\", \"subtotal\": \"$0.0830\"},\n    {\"component\": \"Tool Creation\", \"quantity\": 2, \"unit_price\": \"$0.10\", \"subtotal\": \"$0.0167\"},\n    {\"component\": \"Sessions\", \"quantity\": 1000, \"unit_price\": \"$0.05\", \"subtotal\": \"$50.00\"},\n    {\"component\": \"Retrievals\", \"quantity\": 5000, \"unit_price\": \"$1.00 per 1000\", \"subtotal\": \"$5.00\"},\n    {\"component\": \"Input Token Usage\", \"quantity\": 1200000, \"unit_price\": \"$0.01 per 1M\", \"subtotal\": \"$0.012\"},\n    {\"component\": \"Output Token Usage\", \"quantity\": 600000, \"unit_price\": \"$0.05 per 1M\", \"subtotal\": \"$0.03\"}\n  ]\n}"
+}
